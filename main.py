@@ -1,6 +1,6 @@
-personName = "Mariya"
-personAge = "25"
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
 
-print(personName.upper().isupper())
-print(len(personName))
-print(personName[2])
+sum = num1 + num2
+
+print("The sum is:", sum)
